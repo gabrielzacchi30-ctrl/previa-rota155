@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rota 155 Distribuidora de Bebidas | Seara - SC</title>
+  <meta name="description" content="Rota 155 Distribuidora de Bebidas: distribuidor exclusivo do Chopp BierBaum em Seara e região. Cervejas, refrigerantes, destilados e estrutura completa para eventos. Atendemos de domingo a domingo.">
+  <meta name="theme-color" content="#0b0b0b">
+  <!-- Prévia ao compartilhar o link (WhatsApp, Facebook...).
+       IMPORTANTE: depois de publicar, troque "assets/img/cartao-rota155.jpg" pelo endereço completo,
+       ex.: https://SEU-DOMINIO/assets/img/cartao-rota155.jpg — sem isso a imagem não aparece na prévia. -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Rota 155 Distribuidora de Bebidas">
+  <meta property="og:title" content="Rota 155 Distribuidora de Bebidas">
+  <meta property="og:description" content="Distribuidor exclusivo do Chopp BierBaum em Seara e região. Atendemos eventos, festas e bailes desde 2019.">
+  <meta property="og:image" content="assets/img/cartao-rota155.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/logo-rota155.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/cartao-rota155.jpg">
+  <!-- marca que o JavaScript está ativo (as animações de entrada só escondem conteúdo se o JS funcionar) -->
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ CABEÇALHO ============ -->
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <a href="#inicio" class="brand" aria-label="Rota 155 - início">
+        <img src="assets/img/logo-rota155.svg" alt="" width="44" height="45">
+        <span class="brand__text">Rota 155<small>Distribuidora de Bebidas</small></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Menu principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#clientes">Clientes</a>
+        <a href="#eventos">Eventos</a>
+        <a href="#quem-somos">Quem somos</a>
+        <a href="#contato" class="nav__cta-mobile btn btn--yellow">Cote conosco</a>
+      </nav>
+
+      <a href="https://wa.me/5549999794941?text=Ol%C3%A1%2C%20Rota%20155!%20Tudo%20bem%3F%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" class="btn btn--yellow header__cta" target="_blank" rel="noopener">
+        <svg class="ico" aria-hidden="true"><use href="#i-whats"/></svg> Cote conosco
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <!-- foto leve para todos; o vídeo só entra no PC (ver script.js) -->
+      <img class="hero__media" src="assets/img/brinde-mobile.jpg"
+           srcset="assets/img/brinde-mobile.jpg 800w, assets/img/brinde.jpg 1600w" sizes="100vw"
+           alt="" fetchpriority="high" decoding="async">
+      <video class="hero__media hero__video" muted loop playsinline preload="none" data-src="assets/video/brinde-chopp.mp4" aria-hidden="true"></video>
+      <div class="hero__shade"></div>
+
+      <div class="container hero__content">
+        <p class="eyebrow">Seja bem-vindo ao universo da</p>
+        <h1 class="hero__title">Rota 155 <span>Distribuidora de Bebidas</span></h1>
+        <p class="hero__lead">Distribuidor exclusivo do <strong>Chopp BierBaum</strong> em Seara e região. Eventos, festas e bailes atendidos com excelência no servir desde 2019.</p>
+        <div class="hero__actions">
+          <a href="https://wa.me/5549999794941?text=Ol%C3%A1%2C%20Rota%20155!%20Tudo%20bem%3F%20Gostaria%20de%20saber%20mais%20sobre%20a%20linha%20de%20produtos%20de%20voc%C3%AAs.%20Assim%20que%20puder%2C%20me%20retornem!" class="btn btn--yellow btn--lg" target="_blank" rel="noopener">
+            <svg class="ico" aria-hidden="true"><use href="#i-whats"/></svg> Quero saber mais
+          </a>
+          <a href="#produtos" class="btn btn--ghost btn--lg">Ver produtos</a>
+        </div>
+      </div>
+
+      <ul class="hero__facts container" aria-label="Destaques">
+        <li><strong>Desde 2019</strong><span>empresa familiar</span></li>
+        <li><strong>Domingo a domingo</strong><span>atendimento na distribuidora</span></li>
+        <li><strong>Seara e região</strong><span>eventos em geral</span></li>
+        <li><strong>Câmara fria</strong><span>caminhão e freezers</span></li>
+      </ul>
+    </section>
+
+    <!-- faixa de marcas -->
+    <div class="brands-strip" aria-label="Marcas que distribuímos">
+      <div class="brands-strip__track">
+        <img src="assets/img/marcas/bierbaum.png" alt="BierBaum" loading="lazy">
+        <img src="assets/img/marcas/heineken.png" alt="Heineken" loading="lazy">
+        <img src="assets/img/marcas/brahma.png" alt="Brahma" loading="lazy">
+        <img src="assets/img/marcas/coca-cola.png" alt="Coca-Cola" loading="lazy">
+        <img src="assets/img/marcas/antarctica.png" alt="Antarctica" loading="lazy">
+        <img src="assets/img/marcas/original.png" alt="Original" loading="lazy">
+        <img src="assets/img/marcas/skol.png" alt="Skol" loading="lazy">
+        <img src="assets/img/marcas/kaiser.png" alt="Kaiser" loading="lazy">
+        <img src="assets/img/marcas/fanta.png" alt="Fanta" loading="lazy">
+        <img src="assets/img/marcas/sprite.png" alt="Sprite" loading="lazy">
+        <img src="assets/img/marcas/monster.png" alt="Monster" loading="lazy">
+        <img src="assets/img/marcas/passport.jpg" alt="Passport Scotch" loading="lazy">
+        <!-- duplicado para o loop contínuo -->
+        <img src="assets/img/marcas/bierbaum.png" alt="" aria-hidden="true" loading="lazy">
+        <img src="assets/img/marcas/heineken.png" alt="" aria-hidden="true" loading="lazy">
+        <img src="assets/img/marcas/brahma.png" alt="" aria-hidden="true" loading="lazy">
+        <img src="assets/img/marcas/coca-cola.png" alt="" aria-hidden="true" loading="lazy">
+        <img src="assets/img/marcas/antarctica.png" alt="" aria-hidden="true" loading="lazy">
+        <img src="assets/img/marcas/original.png" alt="" aria-hidden="true" loading="lazy">
+        <img src="assets/img/marcas/skol.png" alt="" aria-hidden="true" loading="lazy">
+        <img src="assets/img/marcas/kaiser.png" alt="" aria-hidden="true" loading="lazy">
+        <img src="assets/img/marcas/fanta.png" alt="" aria-hidden="true" loading="lazy">
+        <img src="assets/img/marcas/sprite.png" alt="" aria-hidden="true" loading="lazy">
+        <img src="assets/img/marcas/monster.png" alt="" aria-hidden="true" loading="lazy">
+        <img src="assets/img/marcas/passport.jpg" alt="" aria-hidden="true" loading="lazy">
+      </div>
+    </div>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="section" id="sobre">
+      <div class="container split">
+        <div class="split__text reveal">
+          <p class="marker"><span>KM 01</span> Olá, somos a</p>
+          <h2 class="title">Rota 155 Distribuidora de Bebidas</h2>
+          <p>Somos uma <strong>empresa familiar</strong> e atendemos toda Seara e região em eventos em geral, festas de igrejas, aniversários, bailes de casais, idosos e juventude, feiras, Kerbfests e Oktoberfests <strong>desde 2019</strong>.</p>
+          <p>Somos o <strong>distribuidor exclusivo do Chopp BierBaum</strong>. Atendemos na distribuidora de <strong>domingo a domingo</strong>, pois vivemos a excelência no servir.</p>
+          <ul class="checks">
+            <li>Linha completa de bebidas e outros produtos</li>
+            <li>Estrutura completa de freezers</li>
+            <li>Caminhão com câmara fria</li>
+          </ul>
+        </div>
+        <div class="split__media reveal">
+          <div class="photo-stack">
+            <img src="assets/img/festa.jpg" alt="Público animado em evento atendido pela Rota 155" loading="lazy" width="800" height="800">
+            <div class="photo-stack__badge">
+              <img src="assets/img/logo-rota155.svg" alt="" width="56" height="57">
+              <span>Excelência<br>no servir</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRODUTOS ============ -->
+    <section class="section section--dark" id="produtos">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="marker"><span>KM 02</span> Linha de produtos</p>
+          <h2 class="title">Conheça nossa linha de produtos Rota 155</h2>
+          <p class="section__sub">Escolha uma linha para ver as marcas, assistir ao vídeo e pedir sua cotação direto no WhatsApp.</p>
+        </header>
+
+        <div class="tabs reveal">
+          <div class="tabs__list" role="tablist" aria-label="Linhas de produtos">
+            <button role="tab" id="tab-bierbaum" aria-controls="painel-bierbaum" aria-selected="true">Chopp BierBaum</button>
+            <button role="tab" id="tab-cervejas" aria-controls="painel-cervejas" aria-selected="false" tabindex="-1">Cervejas</button>
+            <button role="tab" id="tab-refri" aria-controls="painel-refri" aria-selected="false" tabindex="-1">Refrigerantes</button>
+            <button role="tab" id="tab-destilados" aria-controls="painel-destilados" aria-selected="false" tabindex="-1">Destilados e energéticos</button>
+            <button role="tab" id="tab-mercearia" aria-controls="painel-mercearia" aria-selected="false" tabindex="-1">Águas e mercearia</button>
+          </div>
+
+          <!-- BierBaum -->
+          <article class="panel" role="tabpanel" id="painel-bierbaum" aria-labelledby="tab-bierbaum">
+            <div class="panel__media">
+              <video class="lazy-video" muted loop playsinline preload="none" data-poster="assets/img/bierbaum-chopp.jpg" data-src="assets/video/brinde-chopp.mp4"></video>
+              <img class="panel__logo" src="assets/img/marcas/bierbaum.png" alt="BierBaum" loading="lazy">
+            </div>
+            <div class="panel__body">
+              <span class="tag">Exclusivo</span>
+              <h3>Chopp, cervejas e produtos exclusivos BierBaum</h3>
+              <p>Somos representantes exclusivos do Chopp e de toda a linha de produtos BierBaum.</p>
+              <div class="panel__actions">
+                <a class="btn btn--yellow" target="_blank" rel="noopener" href="https://wa.me/5549999794941?text=Ol%C3%A1%2C%20Rota%20155!%20Tudo%20bem%3F%20Gostaria%20de%20saber%20mais%20sobre%20a%20linha%20de%20produtos%20BierBaum.%20Assim%20que%20puder%2C%20me%20retornem!"><svg class="ico" aria-hidden="true"><use href="#i-whats"/></svg> Quero saber mais</a>
+                <button class="btn btn--ghost" data-video="fPruGv6fsX0" data-title="Cervejaria BierBaum - Treze Tílias"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg> Assistir vídeo</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cervejas -->
+          <article class="panel" role="tabpanel" id="painel-cervejas" aria-labelledby="tab-cervejas" hidden>
+            <div class="panel__media">
+              <img src="assets/img/linha-cervejas.jpg" alt="Linha de cervejas da Rota 155" loading="lazy">
+            </div>
+            <div class="panel__body">
+              <span class="tag">Linha nobre</span>
+              <h3>As melhores marcas de cerveja</h3>
+              <p>Somos representantes das melhores marcas de cervejas, fazendo sua experiência de compra única com uma linha completa: BierBaum, Heineken, Antarctica, Original, Brahma, Kaiser e Skol.</p>
+              <ul class="logos">
+                <li><img src="assets/img/marcas/heineken.png" alt="Heineken" loading="lazy"></li>
+                <li><img src="assets/img/marcas/antarctica.png" alt="Antarctica" loading="lazy"></li>
+                <li><img src="assets/img/marcas/original.png" alt="Original" loading="lazy"></li>
+                <li><img src="assets/img/marcas/brahma.png" alt="Brahma" loading="lazy"></li>
+                <li><img src="assets/img/marcas/kaiser.png" alt="Kaiser" loading="lazy"></li>
+                <li><img src="assets/img/marcas/skol.png" alt="Skol" loading="lazy"></li>
+              </ul>
+              <div class="panel__actions">
+                <a class="btn btn--yellow" target="_blank" rel="noopener" href="https://wa.me/5549999794941?text=Ol%C3%A1%2C%20Rota%20155!%20Tudo%20bem%3F%20Gostaria%20de%20saber%20mais%20sobre%20a%20linha%20de%20cervejas%20da%20distribuidora.%20Assim%20que%20puder%2C%20me%20retornem!"><svg class="ico" aria-hidden="true"><use href="#i-whats"/></svg> Quero saber mais</a>
+                <button class="btn btn--ghost" data-video="t1loMJZmdCY" data-title="Rota 155 - Linha de cervejas"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg> Assistir vídeo</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Refrigerantes -->
+          <article class="panel" role="tabpanel" id="painel-refri" aria-labelledby="tab-refri" hidden>
+            <div class="panel__media">
+              <video class="lazy-video" muted loop playsinline preload="none" data-poster="assets/img/linha-refrigerantes.jpg" data-src="assets/video/refrigerantes.mp4"></video>
+            </div>
+            <div class="panel__body">
+              <span class="tag">Linha Coca-Cola</span>
+              <h3>Refrigerantes Coca-Cola, Fanta e Sprite</h3>
+              <p>Somos representantes de toda a linha de produtos da marca Coca-Cola, trazendo uma vasta opção de escolha para o seu evento.</p>
+              <ul class="logos">
+                <li><img src="assets/img/marcas/coca-cola.png" alt="Coca-Cola" loading="lazy"></li>
+                <li><img src="assets/img/marcas/fanta.png" alt="Fanta" loading="lazy"></li>
+                <li><img src="assets/img/marcas/sprite.png" alt="Sprite" loading="lazy"></li>
+              </ul>
+              <div class="panel__actions">
+                <a class="btn btn--yellow" target="_blank" rel="noopener" href="https://wa.me/5549999794941?text=Ol%C3%A1%2C%20Rota%20155!%20Tudo%20bem%3F%20Gostaria%20de%20saber%20mais%20sobre%20a%20linha%20de%20refrigerantes%20da%20distribuidora.%20Assim%20que%20puder%2C%20me%20retornem!"><svg class="ico" aria-hidden="true"><use href="#i-whats"/></svg> Quero saber mais</a>
+                <button class="btn btn--ghost" data-video="MfUGKqHBdIQ" data-title="Rota 155 - Linha de refrigerantes"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg> Assistir vídeo</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Destilados -->
+          <article class="panel" role="tabpanel" id="painel-destilados" aria-labelledby="tab-destilados" hidden>
+            <div class="panel__media">
+              <video class="lazy-video" muted loop playsinline preload="none" data-poster="assets/img/linha-destilados-1.jpg" data-src="assets/video/destilados.mp4"></video>
+            </div>
+            <div class="panel__body">
+              <span class="tag">Para drinks e festas</span>
+              <h3>Destilados, vinhos e energéticos</h3>
+              <p>Somos distribuidores de bebidas destiladas e energéticos para seus drinks e festas, além de uma linha de destilados e vinhos nobres e artesanais.</p>
+              <ul class="logos">
+                <li><img src="assets/img/marcas/passport.jpg" alt="Passport Scotch" loading="lazy"></li>
+                <li><img src="assets/img/marcas/rajska.png" alt="Rajska Vodka" loading="lazy"></li>
+                <li><img src="assets/img/marcas/gin-rocks.png" alt="Gin Rock's" loading="lazy"></li>
+                <li><img src="assets/img/marcas/51.png" alt="Cachaça 51" loading="lazy"></li>
+                <li><img src="assets/img/marcas/doble-w.png" alt="Doble W Steinhaeger" loading="lazy"></li>
+                <li><img src="assets/img/marcas/monster.png" alt="Monster Energy" loading="lazy"></li>
+                <li><img src="assets/img/marcas/nitrix.png" alt="Nitrix" loading="lazy"></li>
+              </ul>
+              <div class="panel__actions">
+                <a class="btn btn--yellow" target="_blank" rel="noopener" href="https://wa.me/5549999794941?text=Ol%C3%A1%2C%20Rota%20155!%20Tudo%20bem%3F%20Gostaria%20de%20saber%20mais%20sobre%20a%20linha%20de%20vinhos%20e%20destilados.%20Assim%20que%20puder%2C%20me%20retornem!"><svg class="ico" aria-hidden="true"><use href="#i-whats"/></svg> Quero saber mais</a>
+                <button class="btn btn--ghost" data-video="335pSzLFKDc" data-title="Rota 155 - Linha de destilados e energéticos"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg> Assistir vídeo</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Mercearia -->
+          <article class="panel" role="tabpanel" id="painel-mercearia" aria-labelledby="tab-mercearia" hidden>
+            <div class="panel__media">
+              <img src="assets/img/linha-destilados-2.jpg" alt="Linha de produtos da Rota 155" loading="lazy">
+            </div>
+            <div class="panel__body">
+              <span class="tag">E muito mais</span>
+              <h3>Águas, carvão e outros produtos de mercearia</h3>
+              <p>Tudo o que você precisa para o seu evento em um só lugar. Atendemos na distribuidora de domingo a domingo, com uma linha completa de bebidas e outros produtos.</p>
+              <div class="panel__actions">
+                <a class="btn btn--yellow" target="_blank" rel="noopener" href="https://wa.me/5549999794941?text=Ol%C3%A1%2C%20Rota%20155!%20Tudo%20bem%3F%20Gostaria%20de%20saber%20mais%20sobre%20a%20linha%20de%20produtos%20da%20sua%20empresa.%20Assim%20que%20puder%2C%20me%20retornem!"><svg class="ico" aria-hidden="true"><use href="#i-whats"/></svg> Quero saber mais</a>
+                <button class="btn btn--ghost" data-video="18TwZvSwYTU" data-title="Rota 155 - Linha de produtos completa"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg> Vídeo: todos os produtos</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVIÇOS ============ -->
+    <section class="section" id="servicos">
+      <div class="container split split--reverse">
+        <div class="split__text reveal">
+          <p class="marker"><span>KM 03</span> Nossos serviços</p>
+          <h2 class="title">Estrutura completa para o seu evento</h2>
+          <p>Atendemos eventos em geral com uma estrutura completa de freezers, caminhão de câmara fria e excelência no servir.</p>
+          <ul class="services">
+            <li><svg class="ico" aria-hidden="true"><use href="#i-glass"/></svg>Eventos em geral e aniversários</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-glass"/></svg>Festas de igrejas</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-glass"/></svg>Bailes de casais, idosos e juventude</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-glass"/></svg>Feiras como EFAICS e FAEPS</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-glass"/></svg>Kerbfests e Oktoberfests</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-truck"/></svg>Caminhão de câmara fria e freezers</li>
+          </ul>
+          <a class="btn btn--yellow" target="_blank" rel="noopener" href="https://wa.me/5549999794941?text=Ol%C3%A1%2C%20Rota%20155!%20Tudo%20bem%3F%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20que%20voc%C3%AAs%20oferecem.%20Assim%20que%20puder%2C%20me%20retornem!"><svg class="ico" aria-hidden="true"><use href="#i-whats"/></svg> Quero saber mais</a>
+        </div>
+        <div class="split__media reveal">
+          <button class="yt" data-video="VwHR3QB6Nq8" data-title="Rota 155 - Serviços" aria-label="Assistir vídeo: Rota 155 Serviços">
+            <img src="https://i.ytimg.com/vi/VwHR3QB6Nq8/hqdefault.jpg" alt="" loading="lazy">
+            <span class="yt__play"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg></span>
+            <span class="yt__label">Clique para ver com áudio</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CLIENTES ============ -->
+    <section class="section section--dark" id="clientes">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="marker"><span>KM 04</span> Nossos clientes</p>
+          <h2 class="title">Conheça alguns de nossos clientes</h2>
+          <p class="section__sub">Clique para conhecer cada um deles.</p>
+        </header>
+
+        <ul class="clients reveal">
+          <li><a href="https://www.instagram.com/deckbarseara/" target="_blank" rel="noopener"><img src="assets/img/clientes/deck-bar.png" alt="" loading="lazy"><span>Deck Bar<small>Seara - SC</small></span></a></li>
+          <li><a href="https://www.instagram.com/container306/" target="_blank" rel="noopener"><img src="assets/img/clientes/container-306.jpg" alt="" loading="lazy"><span>Container 306<small>Seara - SC</small></span></a></li>
+          <li><a href="https://www.instagram.com/restaurantepousadadaspedras/" target="_blank" rel="noopener"><img src="assets/img/clientes/pousada-das-pedras.png" alt="" loading="lazy"><span>Pousada das Pedras<small>Seara - SC</small></span></a></li>
+          <li><a href="https://www.itathermas.com.br/" target="_blank" rel="noopener"><img src="assets/img/clientes/ita-thermas.jpg" alt="" loading="lazy"><span>Itá Thermas Resort e Spa<small>Itá - SC</small></span></a></li>
+          <li><a href="https://www.instagram.com/confrariaita/" target="_blank" rel="noopener"><img src="assets/img/clientes/confraria.png" alt="" loading="lazy"><span>Confraria<small>Itá - SC</small></span></a></li>
+          <li><a href="https://www.instagram.com/bistroquadros/" target="_blank" rel="noopener"><img src="assets/img/clientes/quadros.jpg" alt="" loading="lazy"><span>Quadros Bar e Bistrô<small>Itá - SC</small></span></a></li>
+          <li><a href="https://www.instagram.com/petry_fest_haus/" target="_blank" rel="noopener"><img src="assets/img/clientes/petry-fest-haus.png" alt="" loading="lazy"><span>Petry Fest Haus<small>Arabutã - SC</small></span></a></li>
+          <li class="clients__video">
+            <button class="yt yt--compact" data-video="he6YWGyNzmA" data-title="Nossos clientes Rota 155" aria-label="Assistir vídeo: Nossos clientes Rota 155">
+              <img src="https://i.ytimg.com/vi/he6YWGyNzmA/hqdefault.jpg" alt="" loading="lazy">
+              <span class="yt__play"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg></span>
+              <span class="yt__label">Vídeo: nossos clientes</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ EVENTOS ============ -->
+    <section class="section section--events" id="eventos">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="marker"><span>KM 05</span> Eventos desde 2019</p>
+          <h2 class="title">Conheça nossos eventos</h2>
+        </header>
+
+        <div class="videos reveal">
+          <button class="yt" data-video="oMiAbRezL5o" data-title="Alguns eventos atendidos desde 2019" aria-label="Assistir vídeo: alguns eventos atendidos desde 2019">
+            <img src="https://i.ytimg.com/vi/oMiAbRezL5o/hqdefault.jpg" alt="" loading="lazy">
+            <span class="yt__play"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg></span>
+            <span class="yt__label">Eventos atendidos desde 2019</span>
+          </button>
+          <button class="yt" data-video="nXF3KAs4II8" data-title="26ª Oktoberfest Seara - SC" aria-label="Assistir vídeo: 26ª Oktoberfest Seara">
+            <img src="https://i.ytimg.com/vi/nXF3KAs4II8/hqdefault.jpg" alt="" loading="lazy">
+            <span class="yt__play"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg></span>
+            <span class="yt__label">26ª Oktoberfest Seara - SC</span>
+          </button>
+          <button class="yt" data-video="ameEWbfw0CY" data-title="Rota 155 na 2ª Seara Motor Show" aria-label="Assistir vídeo: Rota 155 na 2ª Seara Motor Show">
+            <img src="https://i.ytimg.com/vi/ameEWbfw0CY/hqdefault.jpg" alt="" loading="lazy">
+            <span class="yt__play"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg></span>
+            <span class="yt__label">2ª Seara Motor Show</span>
+          </button>
+        </div>
+
+        <div class="events reveal">
+          <details class="events__group" open>
+            <summary><h3>Festas e romarias</h3><span class="events__count">8 eventos</span></summary>
+            <ul>
+              <li>Romaria Nossa Senhora Salete 15/09</li>
+              <li>Festas de Igreja de Caraíba</li>
+              <li>Festas de Igreja de Nova Teutônia</li>
+              <li>Festa de Igreja Linha Caçador</li>
+              <li>Festa de Igreja Linha Vani 12/10 Nossa Senhora Aparecida</li>
+              <li>Centenário Nova Teutônia</li>
+              <li>Festa da Cuca desde 2019</li>
+              <li>Festa do Colono e Motorista em Rui Barbosa desde 2019</li>
+            </ul>
+          </details>
+          <details class="events__group" open>
+            <summary><h3>Bailes</h3><span class="events__count">9 eventos</span></summary>
+            <ul>
+              <li>Baile de Casais Água Bonita</li>
+              <li>Baile de Casais Nova Teutônia</li>
+              <li>Baile de Casais Linha Bonita</li>
+              <li>Baile de Casais Caraíba</li>
+              <li>Baile de Casais Cohab São Daniel</li>
+              <li>Baile dos Namorados 13 de Maio</li>
+              <li>Baile Agro Linha Salete</li>
+              <li>Baile Rogério Magrão Rui Barbosa</li>
+              <li>Festa dos Idosos em Linha Caçador, Bairro Industrial, Caraíba, Nova Teutônia e Linha Salete</li>
+            </ul>
+          </details>
+          <details class="events__group" open>
+            <summary><h3>Feiras, rodeios e festivais</h3><span class="events__count">5 eventos</span></summary>
+            <ul>
+              <li>Oktoberfest desde 2019</li>
+              <li>Kerb Fest 2024</li>
+              <li>EFAICS abril de 2024</li>
+              <li>FAEPS abril de 2023</li>
+              <li>Rodeios CTG Seara e Pampa</li>
+            </ul>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ QUEM SOMOS ============ -->
+    <section class="section section--light" id="quem-somos">
+      <div class="container split">
+        <div class="split__media reveal">
+          <figure class="owners">
+            <img src="assets/img/proprietarios.jpg" alt="Ewerton e Mariana Bedin" loading="lazy" width="800" height="800">
+            <figcaption>Ewerton e Mariana Bedin<small>Proprietários Rota 155</small></figcaption>
+          </figure>
+        </div>
+        <div class="split__text reveal">
+          <p class="marker marker--dark"><span>KM 06</span> Quem somos</p>
+          <h2 class="title">Uma história de sucesso e excelência no servir</h2>
+          <p>Estamos em funcionamento desde 2019 e ficamos na <strong>Rua Cilo Antônio Perim, 227, Bairro São João, Seara - SC</strong>. Somos distribuidores exclusivos de Chopp e bebidas BierBaum para Seara e região.</p>
+          <blockquote class="story">
+            <p>Olá, somos Ewerton e Mariana Bedin. Eu, Ewerton, sou nascido em Seara em 1985, sou filho, esposo e pai. Trabalhei na JBS, fui motorista de ônibus e carreta. Eu, Mariana, sou nascida em 1984, também em Seara - SC, sou filha, esposa e mãe. Trabalhei na roça até os meus 21 anos e depois no comércio até 2017, quando me tornei empreendedora e proprietária.</p>
+            <p>Em 2017 montamos nosso primeiro negócio, chamado Tele-Bier e Conveniência Rota 155 Bebidas, e, dois anos depois, empreendemos mais uma vez: assim nasceu a Rota 155 Distribuidora de Bebidas, onde estamos construindo uma história de sucesso e excelência no servir.</p>
+          </blockquote>
+          <ol class="timeline">
+            <li><strong>2017</strong>Tele-Bier e Conveniência Rota 155 Bebidas</li>
+            <li><strong>2019</strong>Nasce a Rota 155 Distribuidora de Bebidas</li>
+            <li><strong>Hoje</strong>Distribuidor exclusivo BierBaum em Seara e região</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO / CTA ============ -->
+    <section class="cta" id="contato">
+      <div class="cta__shade"></div>
+      <div class="container cta__inner reveal">
+        <p class="eyebrow">Olá, Rota 155! Quero saber mais!</p>
+        <h2 class="cta__title">Então fale conosco</h2>
+        <p class="cta__lead">Cote todos os nossos produtos e a estrutura para o seu evento direto pelo WhatsApp.</p>
+        <a class="btn btn--yellow btn--xl" target="_blank" rel="noopener" href="https://wa.me/5549999794941?text=Ol%C3%A1%2C%20Rota%20155!%20Tudo%20bem%3F%20Gostaria%20de%20saber%20mais%20sobre%20a%20linha%20de%20produtos%20da%20sua%20empresa.%20Assim%20que%20puder%2C%20me%20retornem!">
+          <svg class="ico" aria-hidden="true"><use href="#i-whats"/></svg> Cote conosco
+        </a>
+        <div class="cta__phones">
+          <a href="tel:+5549999794941">(49) 99979-4941</a>
+          <a href="tel:+5549999973639">(49) 99997-3639</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="assets/img/logo-rota155.svg" alt="Rota 155" width="72" height="73" loading="lazy">
+        <p>Rota 155 Distribuidora de Bebidas LTDA.<br>Distribuidor exclusivo do Chopp BierBaum em Seara e região.</p>
+      </div>
+      <div>
+        <h3>Endereço</h3>
+        <p>Rua Cilo Antônio Perim, 227<br>Bairro São João, Seara - SC</p>
+        <a class="link" href="https://www.google.com/maps/search/?api=1&query=Rua+Cilo+Ant%C3%B4nio+Perim+227+S%C3%A3o+Jo%C3%A3o+Seara+SC" target="_blank" rel="noopener">Ver no mapa →</a>
+      </div>
+      <div>
+        <h3>Atendimento</h3>
+        <p>Domingo a domingo<br><a href="tel:+5549999794941">(49) 99979-4941</a><br><a href="tel:+5549999973639">(49) 99997-3639</a></p>
+      </div>
+      <div>
+        <h3>Redes sociais</h3>
+        <div class="social">
+          <a href="https://www.instagram.com/rota155distribuidora/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ico" aria-hidden="true"><use href="#i-insta"/></svg></a>
+          <a href="https://www.facebook.com/profile.php?id=100063499183556" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ico" aria-hidden="true"><use href="#i-face"/></svg></a>
+          <a href="https://www.youtube.com/@Rota155DistribuidoradeBebidas" target="_blank" rel="noopener" aria-label="YouTube"><svg class="ico" aria-hidden="true"><use href="#i-yt"/></svg></a>
+          <a href="https://wa.me/5549999794941" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ico" aria-hidden="true"><use href="#i-whats"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="ano">2026</span> Rota 155 Distribuidora de Bebidas. Beba com moderação. Venda proibida para menores de 18 anos.</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flutuante -->
+  <a class="whats-float" href="https://wa.me/5549999794941?text=Ol%C3%A1%2C%20Rota%20155!%20Tudo%20bem%3F%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg class="ico" aria-hidden="true"><use href="#i-whats"/></svg>
+  </a>
+
+  <!-- Modal de vídeo -->
+  <div class="modal" id="videoModal" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__box" role="dialog" aria-modal="true" aria-label="Vídeo">
+      <button class="modal__close" data-close aria-label="Fechar vídeo">✕</button>
+      <div class="modal__frame" id="videoFrame"></div>
+    </div>
+  </div>
+
+  <!-- Ícones -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-whats" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.23-9.43 9.44-9.43a9.4 9.4 0 0 1 9.43 9.44c0 5.2-4.23 9.43-9.44 9.43m8.03-17.47A11.3 11.3 0 0 0 12.05.7C5.79.7.7 5.79.7 12.05c0 2 .52 3.95 1.52 5.67L.6 23.6l6.02-1.58a11.3 11.3 0 0 0 5.42 1.38h.01c6.26 0 11.35-5.09 11.35-11.35 0-3.03-1.18-5.88-3.32-8.02"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86A1 1 0 0 0 8 5.14Z"/></symbol>
+    <symbol id="i-glass" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 3h10v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V3Zm10 5h2a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2M6 8h10"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M1 4h14v12H1zM15 9h4l4 4v3h-8M5.5 19.5a2 2 0 1 0 0-.01M18.5 19.5a2 2 0 1 0 0-.01"/></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm5 5.5a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9ZM17.5 6.5h.01"/></symbol>
+    <symbol id="i-face" viewBox="0 0 24 24"><path fill="currentColor" d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.3 2 10.5 3.6 10.5 6v2H8v3h2.5v11H14V11h2.7l.3-3Z"/></symbol>
+    <symbol id="i-yt" viewBox="0 0 24 24"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15V9l5.8 3-5.8 3Z"/></symbol>
+  </svg>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
